@@ -1,8 +1,5 @@
 # 🧬 SpendDNA: Your Wallet's Year-End Story
 
-![SpendDNA Colab Notebook and Screenshots]((https://drive.google.com/drive/folders/1RZFrd_7KIfT82ZXJpO2-7gt5uVE0RxAz?usp=drive_link))
-*(Above: A screenshot of the tool running on my personal 6-month bank statement)*
-
 ## 📌 Project Overview
 Every Indian student opens a UPI app multiple times a day, yet tracking where that money actually goes remains a challenge. **SpendDNA** is a custom-built transaction analytics pipeline that parses messy, real-world bank exports and decodes your financial fingerprint. 
 
@@ -31,5 +28,6 @@ To simulate real-world data engineering discipline, this project was built under
 4. Run all cells in `SpendDNA_Tanmay_Purushottam_Bokade.ipynb` to view the analysis on the synthetic dataset.
 5. *Bonus:* Swap out the dataset with your own cleaned bank statement CSV to generate your personal SpendDNA report!
 
+https://drive.google.com/drive/folders/1RZFrd_7KIfT82ZXJpO2-7gt5uVE0RxAz?usp=drive_link
 ---
 *Developed by Tanmay Bokade | Computer Engineering, VESIT*
